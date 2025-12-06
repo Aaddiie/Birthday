@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎉</title>
+    <link rel="stylesheet" href="birthday.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Background Animation -->
+        <div class="floating-hearts">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="birthday-card">
+            <div class="card-header">
+                <div class="birthday-icon">
+                    <i class="fas fa-birthday-cake"></i>
+                </div>
+                <h1 class="birthday-title">Happy Birthday!</h1>
+                <div class="sparkles">
+                    <span>✨</span>
+                    <span>🎂</span>
+                    <span>🎈</span>
+                    <span>🎁</span>
+                    <span>✨</span>
+                </div>
+            </div>
+
+            <div class="card-content">
+                <div class="message-section">
+                    <h2 class="dear-text">Pyaari Shrishti</h2>
+                    <p class="birthday-message">
+                      Aaj ke special din par, bas itna kehna hai…
+Tumhari smile sirf cute nahi, dangerous hai — seedha dil pe lagti hai.
+Tumhari hansi kaafi hot ho jaati hai jab woh sirf mere liye hoti hai.
+Aur tum… pata nahi tumhari presence mein kya magic hai,
+par har din thoda sa wild, thoda sa intense
+aur poora ka poora tumhaare naam ho jaata hai.
+                    </p>
+                    <p class="birthday-message">
+                        Happiest Birthday meri JAAN, May your birthday be filled with joy, love, and all the happiness you bring to others. 
+                        You deserve the world and so much more!
+                    </p>
+                    <div class="signature">
+                        <p>With all my love,</p>
+                        <p class="your-name">Your Boyfriend ❤️</p>
+                    </div>
+                </div>
+                <!-- Image Gallery Section -->
+                <div class="gallery-section">
+                    <h3 class="gallery-title">
+                        <i class="fas fa-images"></i>
+                        Our Beautiful Memories
+                    </h3>
+                    <div class="gallery-container">
+                        <div class="gallery-grid" id="imageGallery">
+                            <!-- Images will be populated by JavaScript -->
+                        </div>
+                        <div class="gallery-controls">
+                            <button class="gallery-btn prev-btn" onclick="previousImage()">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <span class="image-counter" id="imageCounter">1 / 10</span>
+                            <button class="gallery-btn next-btn" onclick="nextImage()">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <div class="gallery-actions">
+                            <button class="gallery-action-btn" onclick="openGalleryModal()">
+                                <i class="fas fa-expand"></i>
+                                View All Photos
+                            </button>
+                            <button class="gallery-action-btn" onclick="shuffleGallery()">
+                                <i class="fas fa-random"></i>
+                                Shuffle
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interactive-section">
+                    <button class="magic-button" onclick="createMagic()">
+                        <i class="fas fa-magic"></i>
+                        Click for Magic!
+                    </button>
+                    
+                    <div class="gift-box" onclick="openGift()">
+                        <div class="gift-lid">
+                            <div class="gift-bow"></div>
+                        </div>
+                        <div class="gift-body">
+                            <div class="gift-ribbon"></div>
+                        </div>
+                        <p class="gift-text">Click to open your gift!</p>
+                    </div>
+
+                    <div class="wishes-container">
+                        <h3>Birthday Wishes</h3>
+                        <div class="wishes-list" id="wishesList">
+                            <div class="wish">May all your dreams come true! 🌟</div>
+                            <div class="wish">Wishing you endless happiness! 😊</div>
+                            <div class="wish">You're absolutely amazing! 💖</div>
+                            <div class="wish">Here's to another year of adventures together! 🚀</div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-footer">
+                <div class="celebration-icons">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-gift"></i>
+                    <i class="fas fa-crown"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p class="footer-text">Made with ❤️ for the most special person</p>
+            </div>
+        </div>
+
+        <!-- Confetti Container -->
+        <div id="confetti-container"></div>
+
+        <!-- Music Player -->
+        <div class="music-player">
+            <button class="music-btn" onclick="toggleMusic()">
+                <i class="fas fa-music" id="musicIcon"></i>
+            </button>
+            <audio id="birthdayMusic" loop>
+                <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+            </audio>
+        </div>
+    </div>
+
+    <script src="birthday.js"></script>
+</body>
+</html> 
